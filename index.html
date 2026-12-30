@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Captaste test videos</title>
+<style>
+:root { color-scheme: light dark }
+body { font: 17px/1.5 -apple-system, system-ui, sans-serif; max-width: 640px; margin: 0 auto; padding: 16px }
+video { width: 100%; aspect-ratio: 16 / 9; background: #222; border-radius: 8px }
+footer { font-size: 14px; border-top: 1px solid #8886; margin-top: 32px }
+</style>
+<h1>Captaste test videos</h1>
+<p>Two short videos for testing Korean subtitles. Each one is a series of unrelated sentences read aloud.</p>
+<h2>Japanese speech</h2>
+<video src="review-ja.mp4" controls playsinline preload="metadata"></video>
+<h2>English speech</h2>
+<video src="review-en.mp4" controls playsinline preload="metadata"></video>
+<footer>
+<p>Speech: <a href="https://huggingface.co/datasets/google/fleurs">FLEURS</a> (google/fleurs; ja_jp, en_us), Conneau et al., 2022, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+Changes: selected recordings were joined with pauses, re-encoded and combined with pictures.</p>
+<p>Pictures: drawn for Captaste.</p>
+</footer>
+</html>
